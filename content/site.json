@@ -1,0 +1,57 @@
+{
+  "_note": "Site-wide settings. Edit, then run: python3 _build/build.py",
+  "show_prices": false,
+  "tiers": [
+    {
+      "name": "Start",
+      "price": "$1,000",
+      "for": "For businesses that need dependable, accurate books without hiring in-house.",
+      "includes": [
+        "Monthly bookkeeping and categorization",
+        "Bank and credit card reconciliations",
+        "Accounts payable and receivable tracking",
+        "General ledger maintenance",
+        "Month-end close",
+        "QuickBooks Online support and chart of accounts"
+      ]
+    },
+    {
+      "name": "Grow",
+      "price": "$1,500",
+      "for": "For businesses ready to use their numbers for planning, lenders, or partners.",
+      "popular": true,
+      "includes": [
+        "Everything in Start, plus:",
+        "Monthly financial statements and KPI reporting",
+        "Budget-vs-actual analysis",
+        "Cash-flow reporting",
+        "Managed close with review checkpoints",
+        "Internal controls and process improvement"
+      ]
+    },
+    {
+      "name": "Scale",
+      "price": "$2,500",
+      "for": "For owners who want a financial partner in the room for pricing, growth, and cash-flow decisions.",
+      "includes": [
+        "Everything in Grow, plus:",
+        "Rolling cash-flow and financial forecasting",
+        "Budgeting",
+        "Profitability and pricing analysis",
+        "Scenario and growth modeling",
+        "Standing strategic financial meetings"
+      ]
+    }
+  ],
+  "cleanup_price": "$750",
+  "additional_services": [
+    "Payroll accounting",
+    "AP/AR",
+    "Job costing",
+    "Financial modeling",
+    "Fraud investigation support",
+    "QuickBooks setup and conversion",
+    "Special projects"
+  ],
+  "pricing_note": "Final pricing is based on transaction volume, complexity, number of accounts, reporting requirements, and scope."
+}

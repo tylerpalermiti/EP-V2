@@ -1,0 +1,282 @@
+{
+  "_how_to_add": "Copy one entry, give it a new unique slug, fill every field, then run: python3 _build/build.py. Set icon to one of: truck, trees, crane, clipboard, scales, columns, medical, briefcase, sprout, steps, heart, play. Set type to 'ep' for EP Advisory engagements or 'prior' for partners' prior professional experience (shown with a disclosure). Set publish to false to hide an entry without deleting it. Figures describe what was found or done; never describe them as cash recovered, savings, or tax savings.",
+  "case_studies": [
+    {
+      "slug": "nonprofit-financial-review",
+      "publish": true,
+      "featured": true,
+      "type": "ep",
+      "icon": "clipboard",
+      "title": "Nonprofit financial review",
+      "industry": "Nonprofit (women's club)",
+      "summary": "A three-year independent review that turned concerns about the books into clear findings, and then into an ongoing relationship.",
+      "facts": {
+        "Structure": "1 entity",
+        "Engagement": "Review, then ongoing support"
+      },
+      "figures": [
+        {
+          "value": "3 years",
+          "label": "of financial records reviewed"
+        },
+        {
+          "value": "4",
+          "label": "areas of concern documented for leadership"
+        }
+      ],
+      "challenge": "A nonprofit organization had concerns about the reliability of its existing bookkeeping and asked for an independent, comprehensive review of three years of financial records. It wanted to identify discrepancies, assess reporting practices, and get a clearer picture of its finances.",
+      "issues": [
+        {
+          "title": "Unexplained cash activity",
+          "text": "Cash movements that needed additional explanation and supporting documentation."
+        },
+        {
+          "title": "Unusual vendor checks",
+          "text": "Certain checks and payees appeared inconsistent with typical operating expenses and warranted follow-up."
+        },
+        {
+          "title": "Reporting gaps",
+          "text": "Financial reporting lacked the consistency and timeliness needed for effective oversight."
+        },
+        {
+          "title": "Reconciliation delays",
+          "text": "Untimely reconciliations made it harder to verify balances and detect issues promptly."
+        }
+      ],
+      "work": [
+        "Performed a detailed review of three years of the organization's books.",
+        "Examined cash activity and selected vendor payments.",
+        "Evaluated reconciliation and reporting practices.",
+        "Prepared a structured findings report.",
+        "Presented observations and follow-up items directly to the organization's leadership."
+      ],
+      "outcome": "The organization gained a clearer understanding of its accounting risks, documentation gaps, and opportunities to strengthen oversight. After the findings presentation, it engaged EP Advisory for recurring accounting support.",
+      "takeaway": "Oversight is only as strong as the records behind it. An independent review turns general concern into specific, documented next steps."
+    },
+    {
+      "slug": "trucking-logistics-cleanup",
+      "publish": true,
+      "featured": true,
+      "type": "ep",
+      "icon": "truck",
+      "title": "Trucking & logistics catch-up",
+      "industry": "Trucking & logistics",
+      "summary": "Two years of books brought current across three related companies with heavy intercompany activity.",
+      "facts": {
+        "Structure": "3 related entities",
+        "Engagement": "Cleanup & catch-up"
+      },
+      "figures": [
+        {
+          "value": "2 years",
+          "label": "of books brought up to date"
+        },
+        {
+          "value": "3 entities",
+          "label": "reconciled to each other"
+        }
+      ],
+      "challenge": "The company was two years behind on its accounting across three related entities. Significant intercompany activity and unreconciled balances made it hard to rely on the records for an accurate view of the business.",
+      "issues": [
+        {
+          "title": "Unreconciled accounts",
+          "text": "Bank and credit card accounts had never been reconciled, and due-to and due-from balances did not agree across entities."
+        },
+        {
+          "title": "Incomplete asset accounting",
+          "text": "Trucks and related loans were on the balance sheet, but loan payments and depreciation had not been recorded."
+        },
+        {
+          "title": "Complex intercompany activity",
+          "text": "A high volume of transactions among the three entities had built up without reliable reconciliation."
+        },
+        {
+          "title": "Outdated structure",
+          "text": "The chart of accounts and month-end process needed reorganizing to support ongoing reporting."
+        }
+      ],
+      "work": [
+        "Reconciled bank, credit card, and intercompany accounts.",
+        "Recorded missing loan-payment and depreciation entries.",
+        "Restructured the chart of accounts.",
+        "Brought historical books up to date across all three entities.",
+        "Set up recurring journal entries for ongoing accounting."
+      ],
+      "outcome": "Two years of books were brought current across all three entities, creating a reconciled foundation and repeatable processes to keep them current going forward.",
+      "takeaway": "When related companies trade with each other, the accounts have to tie out across all of them. Otherwise none of the numbers can be fully trusted."
+    },
+    {
+      "slug": "landscaping-nursery-conversion",
+      "publish": true,
+      "featured": true,
+      "type": "ep",
+      "icon": "trees",
+      "title": "Landscaping & nursery conversion",
+      "industry": "Landscaping & nursery",
+      "summary": "Two disconnected QuickBooks Desktop files consolidated into one clean QuickBooks Online company, and a one-time project that became a lasting relationship.",
+      "facts": {
+        "Structure": "1 entity, 2 Desktop files",
+        "Engagement": "Cleanup, then ongoing support"
+      },
+      "figures": [
+        {
+          "value": "2 → 1",
+          "label": "company files consolidated into QuickBooks Online"
+        },
+        {
+          "value": "First-ever",
+          "label": "bank and card reconciliations completed"
+        }
+      ],
+      "challenge": "A single business was running on two separate QuickBooks Desktop company files with paper-heavy processes. The records had never been reconciled, which made a clean move to QuickBooks Online especially complex.",
+      "issues": [
+        {
+          "title": "Two disconnected files",
+          "text": "One legal entity was kept in two Desktop files, complicating consolidation and migration."
+        },
+        {
+          "title": "No reconciliations",
+          "text": "Bank and credit card accounts had never been reconciled, requiring historical cleanup."
+        },
+        {
+          "title": "Paper-based workflows",
+          "text": "Manual, paper-heavy processes limited efficiency and visibility."
+        },
+        {
+          "title": "Outdated account structure",
+          "text": "The chart of accounts needed restructuring, and assets needed to be properly recorded."
+        }
+      ],
+      "work": [
+        "Consolidated the accounting records and converted the business to QuickBooks Online.",
+        "Completed historical bank and credit card reconciliations.",
+        "Reorganized the chart of accounts.",
+        "Recorded business assets to establish a reliable foundation."
+      ],
+      "outcome": "What began as a one-time cleanup became an ongoing relationship. The client retained EP Advisory for recurring accounting, handed over payroll, and asked EP to shop employee healthcare benefit options.",
+      "takeaway": "A system conversion is the moment to fix the foundation, not just move the same problems to a new platform."
+    },
+    {
+      "slug": "construction-quarterly-review",
+      "publish": true,
+      "featured": false,
+      "type": "ep",
+      "icon": "crane",
+      "title": "Construction quarterly financial review",
+      "industry": "Construction",
+      "summary": "Independent quarterly oversight of a large contractor's reporting, with a focus on cash flow, WIP, assets, and inventory.",
+      "facts": {
+        "Structure": "1 entity",
+        "Engagement": "Ongoing quarterly review"
+      },
+      "figures": [
+        {
+          "value": "Every quarter",
+          "label": "independent review of key accounts"
+        },
+        {
+          "value": "5",
+          "label": "construction-specific focus areas"
+        }
+      ],
+      "challenge": "A large construction company needed consistent, independent oversight of its financial reporting, with particular attention to cash flow, work in process, fixed assets, reconciliations, and inventory accuracy.",
+      "issues": [
+        {
+          "title": "Cash-flow visibility",
+          "text": "Helping leadership understand operating liquidity and cash movements."
+        },
+        {
+          "title": "Work in process",
+          "text": "Reviewing WIP statements and supporting schedules for consistency and completeness."
+        },
+        {
+          "title": "Asset depreciation",
+          "text": "Checking that fixed assets and depreciation are properly reflected."
+        },
+        {
+          "title": "Inventory and balances",
+          "text": "Evaluating inventory recording and account reconciliations at each quarter-end."
+        }
+      ],
+      "work": [
+        "Reviews financial statements and account reconciliations at the close of each quarter.",
+        "Analyzes the cash-flow statement and work-in-process schedule.",
+        "Assesses depreciation and inventory balances.",
+        "Presents a consolidated summary of findings and recommended follow-up to leadership."
+      ],
+      "outcome": "Leadership receives a consistent, structured assessment of key accounts and construction-specific reporting each quarter, supporting better-informed decisions and stronger oversight.",
+      "takeaway": "Construction finances move fast. A steady quarterly review helps surface issues in WIP, assets, and cash while they're still easy to address."
+    },
+    {
+      "slug": "law-firm-accounting-remediation",
+      "publish": true,
+      "featured": false,
+      "type": "prior",
+      "icon": "scales",
+      "title": "Law firm accounting remediation",
+      "industry": "Legal services",
+      "summary": "Eight months of catch-up bookkeeping and a five-year trust accounting review for a law firm that had fallen behind.",
+      "facts": {
+        "Engagement": "Historical cleanup and process rebuild"
+      },
+      "figures": [
+        {
+          "value": "~$250,000",
+          "label": "in improperly recorded expenses identified"
+        },
+        {
+          "value": "8 months",
+          "label": "of bookkeeping brought current"
+        },
+        {
+          "value": "5 years",
+          "label": "of trust accounting activity reviewed"
+        }
+      ],
+      "challenge": "A law firm was about eight months behind on bookkeeping. Records were incomplete, accounts were unreconciled, and historical trust accounting needed substantial review.",
+      "issues": [],
+      "work": [
+        "Completed about eight months of historical bookkeeping cleanup.",
+        "Reconciled two bank accounts and three credit cards.",
+        "Identified missing and improperly recorded payments.",
+        "Improved accounts payable processes and addressed revenue recognition issues.",
+        "Reviewed five years of historical trust accounting activity.",
+        "Identified about $250,000 in improperly recorded expenses and coordinated an adjustment affecting the current tax return.",
+        "Established ongoing three-way trust account reconciliations.",
+        "Helped move the firm to a structured, full-cycle accounting process."
+      ],
+      "outcome": "The firm moved toward current records, better reconciliation processes, stronger accounting oversight, and more reliable ongoing reporting.",
+      "takeaway": "A cleanup should do more than get the books current. It should find the underlying issues and put processes in place so they don't come back."
+    },
+    {
+      "slug": "wealth-management-reporting-correction",
+      "publish": true,
+      "featured": false,
+      "type": "prior",
+      "icon": "columns",
+      "title": "Wealth management reporting correction",
+      "industry": "Wealth management",
+      "summary": "Receivables recorded as income had overstated results in historical statements, including statements submitted to the state.",
+      "facts": {
+        "Engagement": "Investigation and reporting correction"
+      },
+      "figures": [
+        {
+          "value": "~$50,000",
+          "label": "of overstated income identified"
+        }
+      ],
+      "challenge": "A wealth management firm had recorded receivables as income, overstating income by about $50,000. The issue affected historical financial reporting, including notarized financial statements submitted to the state.",
+      "issues": [],
+      "work": [
+        "Investigated the underlying accounting discrepancies.",
+        "Identified improper income recognition tied to receivables.",
+        "Developed the appropriate accounting correction.",
+        "Prepared written communication on the reporting issue for the applicable regulatory authority.",
+        "Helped improve the monthly financial reporting process."
+      ],
+      "outcome": "The discrepancies were identified and addressed through a proposed correction, and ongoing financial reporting became more reliable.",
+      "takeaway": "Financial statements are only as reliable as the accounting behind them. Finding discrepancies and correcting reporting practices lets owners decide with more confidence."
+    }
+  ]
+}
