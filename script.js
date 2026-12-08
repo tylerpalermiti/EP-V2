@@ -61,7 +61,7 @@ document.addEventListener("DOMContentLoaded", function () {
           if (status) status.textContent = "Something went wrong. Please email info@epadvisorygroup.com directly.";
         })
         .finally(function () {
-          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Schedule a Consultation"; }
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Send to the partners"; }
         });
     });
   }
