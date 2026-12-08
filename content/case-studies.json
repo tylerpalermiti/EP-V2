@@ -209,7 +209,7 @@
     },
     {
       "slug": "law-firm-accounting-remediation",
-      "publish": true,
+      "publish": false,
       "featured": false,
       "type": "prior",
       "icon": "scales",
@@ -250,7 +250,7 @@
     },
     {
       "slug": "wealth-management-reporting-correction",
-      "publish": true,
+      "publish": false,
       "featured": false,
       "type": "prior",
       "icon": "columns",
