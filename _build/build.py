@@ -788,6 +788,8 @@ c += f"""<section class="page-head" style="padding-bottom:40px"><div class="wrap
         <div class="form-field"><label for="phone">Phone <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
         {sel("service", "service_interest", "What do you need most?", ["Monthly bookkeeping &amp; accounting", "Financial reporting / controller", "Advisory, CFO &amp; forecasting", "Cleanup / catch-up", "Fraud investigation support", "Coordinated tax services", "Not sure yet"])}
         {sel("industry", "industry", "Industry", ["Medical &amp; Healthcare", "Construction &amp; Trades", "Transportation &amp; Logistics", "Professional Services", "Startup / New Business", "Growing / Established Business", "Nonprofit", "Content Creator / Influencer", "Other"])}
+        {sel("stage", "business_stage", "Business stage", ["Starting", "Growing", "Established", "Not sure"])}
+        {sel("employees", "employee_count", "Number of employees", ["Just me", "2 – 10", "11 – 25", "26 – 50", "50+"])}
         {sel("revenue", "revenue_range", "Annual revenue", ["Under $250K", "$250K – $1M", "$1M – $5M", "$5M – $10M", "$10M+"])}
         {sel("books_current", "books_current", "Are your books current?", ["Yes, fully current", "Mostly, a little behind", "No, significantly behind", "Not sure"])}
         <div class="form-field"><label for="software">Accounting software <span class="opt">(optional)</span></label><input type="text" id="software" name="accounting_software" placeholder="e.g. QuickBooks Online"></div>
